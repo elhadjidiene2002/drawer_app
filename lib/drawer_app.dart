@@ -39,7 +39,7 @@ class GmailDrawer extends StatelessWidget {
 
           _item(Icons.favorite, "Favoris"),
           _item(Icons.hourglass_empty, "En attente"),
-          _item(Icons.label_important, "Important", trailing: "63"),
+          _item(Icons.label_important, "Important", trailing: "64"),
           _item(Icons.send, "Envoyés"),
           _item(Icons.schedule_send, "Envois programmes"),
           _item(Icons.outbox, "Boîte d'envoi"),
